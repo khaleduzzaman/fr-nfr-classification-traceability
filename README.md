@@ -8,7 +8,7 @@ Code and data for the paper:
 
 > Khaleduzzaman, Z. Che Embi, and N. K. Why, "Artificial Intelligence for Requirements Engineering: Unified FR/NFR Classification and Trace Link Discovery," *JOIV: International Journal on Informatics Visualization* (under review).
 
-The work is part of an MSc by Research at Multimedia University (MMU), Malaysia. It classifies software requirements as functional (FR) or non-functional (NFR), assigns NFR subtypes, and links each FR to the NFRs that constrain it.
+The work is part of an MSc by Research at Multimedia University (MMU), Malaysia. The complete thesis materials (final pipeline, extension experiments, demo interface, results, annotation data and figures) are in the [`thesis/`](thesis/) folder. It classifies software requirements as functional (FR) or non-functional (NFR), assigns NFR subtypes, and links each FR to the NFRs that constrain it.
 
 ## What the experiments cover
 - Classical machine learning and fine-tuned BERT models for FR/NFR and NFR subtype classification

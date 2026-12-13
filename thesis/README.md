@@ -17,10 +17,10 @@ Every number reported in the thesis can be traced to a file in this folder.
 | `notebooks/Thesis_UI_Demo.ipynb` | A short notebook that trains the final models and opens the Gradio research demonstration interface (thesis Section 4.11, Figure 4.2). |
 | `results/final_run/` | All output files of the official run of `Thesis_Final_Run_v2.ipynb` on Google Colab (thesis Section 4.8, Appendix B). |
 | `results/extension/` | All output files of the extension run (thesis Section 4.9). |
-| `annotation/kits/` | The blank annotation kits and their keys: K1 Label Check (300 requirements) and K2 Trace Judgement (200 FR–NFR pairs). |
+| `annotation/kits/` | The blank annotation kits and their keys: K1 Label Check (300 requirements) and K2 Trace Judgement (200 FR–NFR pairs). The instructions are also reproduced in thesis Appendix A. |
 | `annotation/responses/` | The completed answers of the two annotators (thesis Sections 3.9.1 and 4.10). |
 | `annotation/analysis/` | Agreement statistics (Cohen's kappa) and the linking metrics on the human-judged pairs (thesis Sections 5.6.2 and 5.11). |
-| `figures/` | Figures of Chapters 4 and 5. |
+| `figures/` | All 34 figures of the thesis, named by figure number (for example `figure_3_02_...` is Figure 3.2). |
 
 ## How to reproduce
 
