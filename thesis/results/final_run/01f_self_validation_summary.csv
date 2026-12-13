@@ -1,0 +1,17 @@
+Subcategory,count,mean,low (<0.3),middle (0.3-0.6),high (>=0.6)
+Availability,128.0,0.4684,46.0,33.0,49.0
+Functional Requirement,1282.0,0.5739,225.0,455.0,602.0
+Installability,21.0,0.34,6.0,15.0,0.0
+Interoperability,59.0,0.6792,4.0,18.0,37.0
+Legal Compliance,79.0,0.4049,38.0,18.0,23.0
+Maintainability,144.0,0.2469,96.0,25.0,23.0
+Operational,132.0,0.2114,88.0,27.0,17.0
+Performance,278.0,0.4888,91.0,80.0,107.0
+Portability,64.0,0.4372,27.0,13.0,24.0
+Reliability,36.0,0.4662,16.0,7.0,13.0
+Scalability,129.0,0.1923,87.0,29.0,13.0
+Security,393.0,0.3447,177.0,143.0,73.0
+Supportability,30.0,0.239,18.0,11.0,1.0
+Testability,55.0,0.418,11.0,36.0,8.0
+Usability,253.0,0.4292,100.0,59.0,94.0
+ALL,3083.0,0.4599,1030.0,969.0,1084.0

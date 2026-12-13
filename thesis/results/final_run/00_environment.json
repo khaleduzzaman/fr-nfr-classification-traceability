@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "gensim": "4.4.0",
+  "nltk": "3.10.4",
+  "imbalanced-learn": "0.14.2",
+  "statsmodels": "0.15.0",
+  "scipy": "1.16.3",
+  "seed": 42,
+  "started": "2026-12-13 06:37:38"
+}

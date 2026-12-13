@@ -1,0 +1,16 @@
+                  precision    recall  f1-score   support
+
+    Availability      0.705     0.437     0.539        71
+Legal Compliance      0.457     0.100     0.165       209
+ Maintainability      0.571     0.107     0.180        75
+     Operational      0.158     0.038     0.062       157
+     Performance      0.489     0.540     0.513       163
+     Portability      0.556     0.066     0.118        76
+     Reliability      0.500     0.086     0.146        35
+     Scalability      0.353     0.063     0.107        95
+        Security      0.278     0.861     0.420       237
+       Usability      0.521     0.571     0.545       301
+
+        accuracy                          0.383      1419
+       macro avg      0.459     0.287     0.279      1419
+    weighted avg      0.429     0.383     0.329      1419

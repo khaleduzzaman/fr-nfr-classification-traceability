@@ -1,0 +1,63 @@
+{
+  "cleaned": {
+    "rows": 3083,
+    "FR": 1282,
+    "NFR": 1801,
+    "n_subcategories_nfr": 14,
+    "mean_words": 16.6,
+    "median_words": 14.0,
+    "min_words": 5,
+    "max_words": 72,
+    "distinct_modules": 164,
+    "shall_pct": 98.2,
+    "the_system_shall_prefix_pct": 72.0,
+    "non_ascii_rows": 0,
+    "nfr_subcategory_counts": {
+      "Security": 393,
+      "Performance": 278,
+      "Usability": 253,
+      "Maintainability": 144,
+      "Operational": 132,
+      "Scalability": 129,
+      "Availability": 128,
+      "Legal Compliance": 79,
+      "Portability": 64,
+      "Interoperability": 59,
+      "Testability": 55,
+      "Reliability": 36,
+      "Supportability": 30,
+      "Installability": 21
+    }
+  },
+  "raw": {
+    "rows": 3357,
+    "FR": 1362,
+    "NFR": 1995,
+    "n_subcategories_nfr": 15,
+    "mean_words": 16.9,
+    "median_words": 14.0,
+    "min_words": 4,
+    "max_words": 72,
+    "distinct_modules": 165,
+    "shall_pct": 98.3,
+    "the_system_shall_prefix_pct": 72.7,
+    "non_ascii_rows": 0,
+    "nfr_subcategory_counts": {
+      "Security": 435,
+      "Usability": 284,
+      "Performance": 281,
+      "Maintainability": 162,
+      "Operational": 147,
+      "Availability": 141,
+      "Scalability": 136,
+      "Legal Compliance": 95,
+      "Portability": 73,
+      "Interoperability": 64,
+      "Testability": 55,
+      "Reliability": 51,
+      "Supportability": 48,
+      "Installability": 21,
+      "Regulatory": 2
+    }
+  }
+}

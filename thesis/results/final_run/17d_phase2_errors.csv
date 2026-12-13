@@ -1,0 +1,65 @@
+Requirement Text,Subcategory,pred_gb,self_validation_confidence
+The system shall automatically generate alerts if any third-party services are unavailable.,Operational,Interoperability,0.0
+"The system shall provide tools and mechanisms for capacity planning and resource management, allowing administrators to monitor resource utilization, forecast future needs, and proactively scale the system to meet demand, avoiding performance bottlenecks and resource exhaustion.",Operational,Scalability,0.2
+"The system shall be designed to be reliable and fault-tolerant, minimizing the risk of failures and ensuring continuous operation.",Reliability,Availability,1.0
+The system shall follow industry best practices and design patterns for software development.,Maintainability,Security,0.0
+The website shall be tested with real users to identify and address any usability issues.,Usability,Supportability,0.3333333333333333
+The system shall comply with PCI DSS standards (if handling credit card data).,Legal Compliance,Security,0.5
+"The system shall be designed to be responsive and adapt to different screen sizes and resolutions, providing an optimal user experience on desktops, laptops, tablets, and smartphones.",Portability,Usability,0.0
+"The system shall use a configuration management system (e.g., Ansible, Chef, Puppet, SaltStack) to automate system configuration, ensure consistency across environments (development, staging, production), and simplify system administration tasks.",Operational,Security,0.3333333333333333
+The system shall provide a mechanism for transforming data between different formats during integration.,Interoperability,Portability,0.6666666666666666
+"The system shall be able to handle a sudden spike in traffic (e.g., during a flash sale) without significant performance degradation.",Performance,Scalability,0.0
+The system shall be able to handle at least 500 concurrent users.,Performance,Scalability,0.5
+The database shall have built in recovery mechanism.,Reliability,Operational,0.5
+The system shall employ redundancy and failover mechanisms to ensure high availability and fault tolerance.,Reliability,Availability,0.25
+The system shall have a documented process for handling data backups and restores.,Operational,Legal Compliance,0.5
+The system should be easily migratable to new environments.,Portability,Usability,0.0
+The system shall be designed to minimize user errors and provide mechanisms for recovering from errors gracefully.,Usability,Reliability,0.25
+"The system shall provide users with the ability to access, modify, and delete their personal data.",Legal Compliance,Security,0.0
+"The system shall provide comprehensive user documentation, including a user manual, FAQs, and tutorials.",Supportability,Usability,0.2857142857142857
+The system shall comply with PCI DSS standards if handling credit card payments.,Security,Legal Compliance,0.0
+The system shall provide a mechanism for users to dispute charges or report fraudulent activity.,Legal Compliance,Usability,0.0
+"The system shall support zero-downtime deployments for updates and patches, using techniques such as rolling deployments, blue-green deployments, or canary deployments, allowing new versions of the system to be deployed without interrupting user service or requiring a maintenance window.",Availability,Operational,0.1111111111111111
+"The system shall provide adequate tools and resources for supporting users and resolving issues, such as FAQs, knowledge bases, and customer support channels.",Supportability,Usability,0.5
+The system shall support data import and export in standard formats.,Interoperability,Portability,0.2
+The API documentation shall include clear examples and use cases.,Interoperability,Usability,0.25
+The system shall be designed to prevent user errors where possible.,Usability,Security,1.0
+The system shall employ redundancy and failover mechanisms to ensure high availability.,Reliability,Availability,0.0
+The system shall be accessible to users with disabilities.,Usability,Security,1.0
+"The system shall use a continuous integration/continuous delivery (CI/CD) pipeline to automate testing and deployment, ensuring that all code changes are thoroughly tested before being released.",Testability,Maintainability,0.25
+"The system shall support zero-downtime deployments for updates and patches, using techniques such as rolling deployments, blue-green deployments, or canary deployments.",Availability,Security,0.16666666666666666
+"The admin panel shall use a separate, secure authentication mechanism from the user-facing website.",Security,Usability,0.5
+The user registration form shall allow for pasting into password fields to support password managers.,Usability,Security,0.16666666666666666
+"Form fields shall have appropriate input types (e.g., email, number, date) to facilitate data entry on mobile devices.",Usability,Security,0.0
+The system shall provide regular updates and patches to address bugs and security vulnerabilities.,Supportability,Reliability,0.0
+...management process that includes testing and validation of patches before deployment.,Security,Operational,0.0
+The database schema shall be well-documented.,Maintainability,Supportability,0.0
+"The system should avoid the usage of ""magic numbers"".",Maintainability,Usability,0.0
+"The system shall be able to handle sending a large volume of email notifications (e.g., during a promotional campaign).",Scalability,Performance,0.0
+The system shall support Single Sign-On (SSO) with external identity providers.,Interoperability,Usability,0.0
+The API shall support both synchronous and asynchronous communication patterns.,Interoperability,Security,0.3333333333333333
+The system should provide quick responses to user interactions.,Performance,Usability,0.0
+"The system shall be able to handle a peak load of 20,000 concurrent users during promotional events.",Scalability,Performance,0.25
+Code reviews shall be mandatory for all code changes before merging to the main branch.,Maintainability,Legal Compliance,0.5
+"The system shall use infrastructure as code (IaC) principles and tools (e.g., Terraform, CloudFormation) to manage and provision infrastructure resources.",Operational,Maintainability,0.5
+"The system shall be able to handle a sudden spike in traffic (e.g., during a flash sale).",Performance,Scalability,0.0
+The customer support system shall respond to user inquiries promptly.,Performance,Usability,0.0
+The system shall log all errors and exceptions with sufficient detail for troubleshooting.,Operational,Usability,0.0
+The system shall have a documented incident response plan for security incidents.,Operational,Security,0.0
+The mobile app codebase shall be well-documented and maintainable.,Maintainability,Usability,1.0
+All administrator actions shall be logged and audited.,Security,Supportability,1.0
+The system shall be designed to easily integrate with new third-party systems in the future.,Maintainability,Interoperability,0.0
+The system shall have a clear and accessible process for handling legal requests for user data.,Legal Compliance,Supportability,0.25
+The system shall maintain records of all data breaches and security incidents.,Legal Compliance,Operational,0.0
+Data integrity checks shall be performed regularly.,Reliability,Legal Compliance,0.0
+"The system shall provide a mechanism for uninstalling the system cleanly, removing all installed files, configurations, and registry entries (if applicable).",Installability,Security,0.4
+"The search function shall support auto-completion, and spelling correction.",Usability,Maintainability,0.0
+"The system shall support rolling deployments or blue-green deployments to minimize downtime during updates and ensure continuous availability, allowing new versions of the system to be deployed without interrupting user service or requiring a maintenance window.",Operational,Performance,0.2
+The system shall be designed to be easily testable.,Maintainability,Portability,0.3333333333333333
+The system shall use a well-defined API for communication between different modules.,Maintainability,Portability,0.0
+The system must be resilient to network outages.,Availability,Performance,1.0
+The codebase shall be well-documented.,Maintainability,Supportability,0.0
+The system shall provide a user-friendly interface for contacting customer support.,Supportability,Usability,0.2
+"The system shall provide a configuration wizard or tool to simplify initial setup and configuration, guiding administrators through the necessary steps.",Installability,Supportability,0.4
+The DPO (or equivalent role) shall be independent and report directly to the highest level of management.,Legal Compliance,Operational,0.0
+The system shall automatically restart failed services.,Availability,Operational,0.0

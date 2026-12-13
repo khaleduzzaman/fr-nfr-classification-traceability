@@ -1,0 +1,82 @@
+{
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "gensim": "4.4.0",
+    "nltk": "3.10.4",
+    "imbalanced-learn": "0.14.2",
+    "statsmodels": "0.15.0",
+    "scipy": "1.16.3",
+    "seed": 42,
+    "started": "2026-12-09 17:23:47"
+  },
+  "device": "cuda",
+  "sbert": "sentence-transformers/all-MiniLM-L6-v2",
+  "bert": "bert-base-uncased",
+  "llm": "Qwen/Qwen2.5-1.5B-Instruct",
+  "best_beta": {
+    "Hybrid, Word2Vec block normalised": 0.25,
+    "TF-IDF + SBERT": 1.0
+  },
+  "E4": {
+    "domain_classifier_accuracy_mean": 0.9383746012216715,
+    "domain_classifier_accuracy_sd": 0.014040476535199752,
+    "top_terms_synthetic": [
+      "system shall",
+      "shall",
+      "system",
+      "allow administrator",
+      "shall designed",
+      "code",
+      "shall use",
+      "manage",
+      "mechanism",
+      "clear",
+      "page shall",
+      "order",
+      "api",
+      "handle",
+      "email",
+      "shall allow",
+      "checkout",
+      "least",
+      "securely",
+      "designed"
+    ],
+    "top_terms_PROMISE+": [
+      "must",
+      "will",
+      "product shall",
+      "capable",
+      "shall capable",
+      "information",
+      "ability",
+      "should",
+      "duap",
+      "application",
+      "any",
+      "can",
+      "duap system",
+      "data",
+      "interface",
+      "train",
+      "may",
+      "capability",
+      "meeting",
+      "vcd"
+    ],
+    "promise_tokens_unseen_in_synthetic_training_pct": 28.6,
+    "style": {
+      "synthetic_shall_pct": 98.2,
+      "promise_shall_pct": 52.2,
+      "synthetic_the_system_shall_pct": 72.0,
+      "promise_the_system_shall_pct": 14.6,
+      "synthetic_mean_words": 16.6,
+      "promise_mean_words": 22.7
+    }
+  },
+  "runtime_minutes": 96.6
+}

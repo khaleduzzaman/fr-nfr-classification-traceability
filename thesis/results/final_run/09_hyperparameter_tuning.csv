@@ -1,0 +1,4 @@
+classifier,phase,grid,best_params,best_cv_f1_w
+SVM,Phase 1,"{""C"": [0.1, 1.0, 10.0], ""kernel"": [""linear"", ""rbf""]}","{""C"": 1.0, ""kernel"": ""rbf""}",0.95730879478386
+GB,Phase 2,"{""n_estimators"": [100], ""learning_rate"": [0.1], ""max_depth"": [3, 5, 7]}","{""learning_rate"": 0.1, ""max_depth"": 7, ""n_estimators"": 100}",0.7930056975231867
+RF,Phase 2,"{""n_estimators"": [100, 200], ""max_depth"": [null, 20]}","{""max_depth"": null, ""n_estimators"": 200}",0.7027882942952046

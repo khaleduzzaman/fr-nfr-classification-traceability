@@ -1,0 +1,27 @@
+Requirement Text,Type,Subcategory,pred_type
+Access to reports shall be restricted based on user roles.,NFR,Security,FR
+"The system shall require users to periodically change their passwords (e.g., every 90 days).",NFR,Security,FR
+The system shall provide keyboard navigation for all interactive elements.,FR,Functional Requirement,NFR
+The system shall obtain user consent before collecting and using their personal data.,FR,Functional Requirement,NFR
+The system shall prevent users from registering with common or easily guessed passwords.,FR,Functional Requirement,NFR
+The system shall provide a mechanism for users to dispute charges or report fraudulent activity.,NFR,Legal Compliance,FR
+The system shall support screen readers.,FR,Functional Requirement,NFR
+The system shall have the functionality to zoom images.,FR,Functional Requirement,NFR
+The API shall be secured using appropriate authentication and authorization mechanisms.,FR,Functional Requirement,NFR
+The system shall provide a sitemap to help users navigate the website.,NFR,Usability,FR
+"The system shall provide an API for integrating with third-party systems (e.g., CRM, ERP, marketing automation).",FR,Functional Requirement,NFR
+The system shall provide alternative text for all images.,FR,Functional Requirement,NFR
+The user registration form shall allow for pasting into password fields to support password managers.,NFR,Usability,FR
+The new password shall meet the same complexity requirements as the registration password.,FR,Functional Requirement,NFR
+The system shall provide a size chart or guide for products with size variations.,FR,Functional Requirement,NFR
+The customer service contact form shall be easily accessible from all pages of the website.,NFR,Usability,FR
+The system shall provide a clear and informative error message if a discount code is invalid.,FR,Functional Requirement,NFR
+"The API shall be well-documented and follow industry standards (e.g., RESTful API).",FR,Functional Requirement,NFR
+"The exchange rates shall be updated regularly (e.g., daily).",FR,Functional Requirement,NFR
+The system shall provide a user-friendly interface for searching for products.,FR,Functional Requirement,NFR
+The system shall securely store payment gateway credentials.,FR,Functional Requirement,NFR
+The system shall require users to agree to the terms of service before creating an account or placing an order.,NFR,Legal Compliance,FR
+The system shall provide sufficient color contrast between text and background.,FR,Functional Requirement,NFR
+The checkout process shall be secure (using HTTPS).,FR,Functional Requirement,NFR
+The system shall collect information about the user's browser and operating system when a bug report is submitted (with user consent).,FR,Functional Requirement,NFR
+The system shall provide a clear and easy-to-understand returns and exchanges policy.,FR,Functional Requirement,NFR

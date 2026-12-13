@@ -1,0 +1,41 @@
+{
+  "rows": 3357,
+  "columns": [
+    "Type",
+    "Subcategory",
+    "Requirement Text",
+    "Source/Module"
+  ],
+  "nulls": {
+    "Type": 0,
+    "Subcategory": 0,
+    "Requirement Text": 0,
+    "Source/Module": 1
+  },
+  "exact_duplicate_rows": 115,
+  "duplicate_texts": 265,
+  "type_counts": {
+    "NFR": 1995,
+    "FR": 1362
+  },
+  "subcategory_counts": {
+    "Functional Requirement": 1362,
+    "Security": 435,
+    "Usability": 284,
+    "Performance": 281,
+    "Maintainability": 162,
+    "Operational": 147,
+    "Availability": 141,
+    "Scalability": 136,
+    "Legal Compliance": 95,
+    "Portability": 73,
+    "Interoperability": 64,
+    "Testability": 55,
+    "Reliability": 51,
+    "Supportability": 48,
+    "Installability": 21,
+    "Regulatory": 2
+  },
+  "no_terminal_punctuation": 8,
+  "non_ascii_rows": 0
+}

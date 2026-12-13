@@ -1,0 +1,694 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "gensim": "4.4.0",
+    "nltk": "3.10.4",
+    "imbalanced-learn": "0.14.2",
+    "statsmodels": "0.15.0",
+    "scipy": "1.16.3",
+    "seed": 42,
+    "started": "2026-12-13 06:37:38"
+  },
+  "synthetic_md5": "0031d3805c50d5c8fef8838138423b20",
+  "cleaning": {
+    "original_size": 3357,
+    "dropped_missing": 0,
+    "dropped_truncated": 8,
+    "dropped_normalised_near_dups": 266,
+    "merged_regulatory_to_legal": 2,
+    "dropped_full_duplicates": 0,
+    "text_label_conflicts": 0,
+    "dropped_text_duplicates_final": 0,
+    "final_size": 3083
+  },
+  "corpus": {
+    "rows": 3083,
+    "FR": 1282,
+    "NFR": 1801,
+    "n_subcategories_nfr": 14,
+    "mean_words": 16.6,
+    "median_words": 14.0,
+    "min_words": 5,
+    "max_words": 72,
+    "distinct_modules": 164,
+    "shall_pct": 98.2,
+    "the_system_shall_prefix_pct": 72.0,
+    "non_ascii_rows": 0,
+    "nfr_subcategory_counts": {
+      "Security": 393,
+      "Performance": 278,
+      "Usability": 253,
+      "Maintainability": 144,
+      "Operational": 132,
+      "Scalability": 129,
+      "Availability": 128,
+      "Legal Compliance": 79,
+      "Portability": 64,
+      "Interoperability": 59,
+      "Testability": 55,
+      "Reliability": 36,
+      "Supportability": 30,
+      "Installability": 21
+    }
+  },
+  "corpus_raw": {
+    "rows": 3357,
+    "FR": 1362,
+    "NFR": 1995,
+    "n_subcategories_nfr": 15,
+    "mean_words": 16.9,
+    "median_words": 14.0,
+    "min_words": 4,
+    "max_words": 72,
+    "distinct_modules": 165,
+    "shall_pct": 98.3,
+    "the_system_shall_prefix_pct": 72.7,
+    "non_ascii_rows": 0,
+    "nfr_subcategory_counts": {
+      "Security": 435,
+      "Usability": 284,
+      "Performance": 281,
+      "Maintainability": 162,
+      "Operational": 147,
+      "Availability": 141,
+      "Scalability": 136,
+      "Legal Compliance": 95,
+      "Portability": 73,
+      "Interoperability": 64,
+      "Testability": 55,
+      "Reliability": 51,
+      "Supportability": 48,
+      "Installability": 21,
+      "Regulatory": 2
+    }
+  },
+  "phase1_single": {
+    "phase": "Phase 1 (FR vs NFR)",
+    "model": "SVM",
+    "n_test": 617,
+    "accuracy": 0.9578606158833063,
+    "precision_w": 0.9582933513104333,
+    "recall_w": 0.9578606158833063,
+    "f1_w": 0.9576994069042878,
+    "f1_macro": 0.9562888283378747
+  },
+  "phase2_single": [
+    {
+      "phase": "Phase 2 (NFR sub-category)",
+      "model": "GB",
+      "n_test": 361,
+      "accuracy": 0.8227146814404432,
+      "precision_w": 0.8251903597253428,
+      "recall_w": 0.8227146814404432,
+      "f1_w": 0.81958514732871,
+      "f1_macro": 0.7323272306428523
+    },
+    {
+      "phase": "Phase 2 (NFR sub-category)",
+      "model": "RF",
+      "n_test": 361,
+      "accuracy": 0.7839335180055401,
+      "precision_w": 0.7765223153211434,
+      "recall_w": 0.7839335180055401,
+      "f1_w": 0.7696374698312431,
+      "f1_macro": 0.6303346099997268
+    }
+  ],
+  "best_phase2_by_test_accuracy": "GB",
+  "cv_full_dataset": {
+    "accuracy_mean": {
+      "SVM (Phase 1)": 0.9637,
+      "GB (Phase 2)": 0.829,
+      "RF (Phase 2)": 0.7679
+    },
+    "accuracy_std": {
+      "SVM (Phase 1)": 0.0083,
+      "GB (Phase 2)": 0.0154,
+      "RF (Phase 2)": 0.0256
+    },
+    "precision_w_mean": {
+      "SVM (Phase 1)": 0.9637,
+      "GB (Phase 2)": 0.8312,
+      "RF (Phase 2)": 0.7721
+    },
+    "precision_w_std": {
+      "SVM (Phase 1)": 0.0083,
+      "GB (Phase 2)": 0.0176,
+      "RF (Phase 2)": 0.0163
+    },
+    "recall_w_mean": {
+      "SVM (Phase 1)": 0.9637,
+      "GB (Phase 2)": 0.829,
+      "RF (Phase 2)": 0.7679
+    },
+    "recall_w_std": {
+      "SVM (Phase 1)": 0.0083,
+      "GB (Phase 2)": 0.0154,
+      "RF (Phase 2)": 0.0256
+    },
+    "f1_w_mean": {
+      "SVM (Phase 1)": 0.9636,
+      "GB (Phase 2)": 0.824,
+      "RF (Phase 2)": 0.7531
+    },
+    "f1_w_std": {
+      "SVM (Phase 1)": 0.0083,
+      "GB (Phase 2)": 0.0151,
+      "RF (Phase 2)": 0.024
+    }
+  },
+  "cv_training_partition": {
+    "accuracy_mean": {
+      "SVM (Phase 1)": 0.9615,
+      "GB (Phase 2)": 0.8118,
+      "RF (Phase 2)": 0.7403
+    },
+    "accuracy_std": {
+      "SVM (Phase 1)": 0.0105,
+      "GB (Phase 2)": 0.0212,
+      "RF (Phase 2)": 0.0114
+    },
+    "precision_w_mean": {
+      "SVM (Phase 1)": 0.9618,
+      "GB (Phase 2)": 0.8093,
+      "RF (Phase 2)": 0.7461
+    },
+    "precision_w_std": {
+      "SVM (Phase 1)": 0.0102,
+      "GB (Phase 2)": 0.0269,
+      "RF (Phase 2)": 0.0194
+    },
+    "recall_w_mean": {
+      "SVM (Phase 1)": 0.9615,
+      "GB (Phase 2)": 0.8118,
+      "RF (Phase 2)": 0.7403
+    },
+    "recall_w_std": {
+      "SVM (Phase 1)": 0.0105,
+      "GB (Phase 2)": 0.0212,
+      "RF (Phase 2)": 0.0114
+    },
+    "f1_w_mean": {
+      "SVM (Phase 1)": 0.9614,
+      "GB (Phase 2)": 0.8049,
+      "RF (Phase 2)": 0.7233
+    },
+    "f1_w_std": {
+      "SVM (Phase 1)": 0.0106,
+      "GB (Phase 2)": 0.0234,
+      "RF (Phase 2)": 0.0166
+    }
+  },
+  "mcnemar": {
+    "n_test": 361,
+    "n11_both_correct": 273,
+    "n10_only_GB": 24,
+    "n01_only_RF": 10,
+    "n00_both_wrong": 54,
+    "statistic": 4.970588235294118,
+    "p_value": 0.025781877777472546,
+    "significant_0.05": true
+  },
+  "ablation_phase1": [
+    {
+      "phase": "Phase 1",
+      "features": "TF-IDF only",
+      "dim": 3000,
+      "model": "SVM",
+      "accuracy": 0.9497568881685575,
+      "precision_w": 0.9504369981852286,
+      "recall_w": 0.9497568881685575,
+      "f1_w": 0.949509985855639,
+      "f1_macro": 0.9477816696652097
+    },
+    {
+      "phase": "Phase 1",
+      "features": "TF-IDF only",
+      "dim": 3000,
+      "model": "GB",
+      "accuracy": 0.9124797406807131,
+      "precision_w": 0.9156075262450607,
+      "recall_w": 0.9124797406807131,
+      "f1_w": 0.9114195925351127,
+      "f1_macro": 0.9079409814323607
+    },
+    {
+      "phase": "Phase 1",
+      "features": "TF-IDF only",
+      "dim": 3000,
+      "model": "RF",
+      "accuracy": 0.9351701782820098,
+      "precision_w": 0.9354099457631141,
+      "recall_w": 0.9351701782820098,
+      "f1_w": 0.9349221644681349,
+      "f1_macro": 0.9327520435967303
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Word2Vec only",
+      "dim": 100,
+      "model": "SVM",
+      "accuracy": 0.9124797406807131,
+      "precision_w": 0.9139050967475489,
+      "recall_w": 0.9124797406807131,
+      "f1_w": 0.9117354357460549,
+      "f1_macro": 0.9084791016569244
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Word2Vec only",
+      "dim": 100,
+      "model": "GB",
+      "accuracy": 0.9222042139384117,
+      "precision_w": 0.9224860004196972,
+      "recall_w": 0.9222042139384117,
+      "f1_w": 0.9218506044472442,
+      "f1_macro": 0.9191985332634888
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Word2Vec only",
+      "dim": 100,
+      "model": "RF",
+      "accuracy": 0.9238249594813615,
+      "precision_w": 0.92442821366687,
+      "recall_w": 0.9238249594813615,
+      "f1_w": 0.9233930708138045,
+      "f1_macro": 0.9207255231612471
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Hybrid",
+      "dim": 3100,
+      "model": "SVM",
+      "accuracy": 0.9578606158833063,
+      "precision_w": 0.9582933513104333,
+      "recall_w": 0.9578606158833063,
+      "f1_w": 0.9576994069042878,
+      "f1_macro": 0.9562888283378747
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Hybrid",
+      "dim": 3100,
+      "model": "GB",
+      "accuracy": 0.9205834683954619,
+      "precision_w": 0.9211443300977624,
+      "recall_w": 0.9205834683954619,
+      "f1_w": 0.9201332014867324,
+      "f1_macro": 0.9173521411681087
+    },
+    {
+      "phase": "Phase 1",
+      "features": "Hybrid",
+      "dim": 3100,
+      "model": "RF",
+      "accuracy": 0.9238249594813615,
+      "precision_w": 0.9256744408867754,
+      "recall_w": 0.9238249594813615,
+      "f1_w": 0.9231444307086785,
+      "f1_macro": 0.9202862098634098
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "threshold": 0.1,
+      "n_links": 92416,
+      "link_density": 1.0,
+      "mean_similarity_above": 0.5772021377282976
+    },
+    {
+      "threshold": 0.15,
+      "n_links": 92416,
+      "link_density": 1.0,
+      "mean_similarity_above": 0.5772021377282976
+    },
+    {
+      "threshold": 0.2,
+      "n_links": 92416,
+      "link_density": 1.0,
+      "mean_similarity_above": 0.5772021377282976
+    },
+    {
+      "threshold": 0.25,
+      "n_links": 92416,
+      "link_density": 1.0,
+      "mean_similarity_above": 0.5772021377282976
+    },
+    {
+      "threshold": 0.3,
+      "n_links": 92416,
+      "link_density": 1.0,
+      "mean_similarity_above": 0.5772021377282976
+    },
+    {
+      "threshold": 0.35,
+      "n_links": 92414,
+      "link_density": 0.9999783587257618,
+      "mean_similarity_above": 0.5772071297677069
+    },
+    {
+      "threshold": 0.4,
+      "n_links": 92290,
+      "link_density": 0.9986365997229917,
+      "mean_similarity_above": 0.5774637201658355
+    },
+    {
+      "threshold": 0.45,
+      "n_links": 90976,
+      "link_density": 0.9844182825484764,
+      "mean_similarity_above": 0.5795467121672324
+    },
+    {
+      "threshold": 0.5,
+      "n_links": 84370,
+      "link_density": 0.9129371537396122,
+      "mean_similarity_above": 0.5872815884268175
+    },
+    {
+      "threshold": 0.55,
+      "n_links": 64563,
+      "link_density": 0.6986127943213296,
+      "mean_similarity_above": 0.6053965729269914
+    },
+    {
+      "threshold": 0.6,
+      "n_links": 33254,
+      "link_density": 0.3598294667590028,
+      "mean_similarity_above": 0.6337383612700559
+    }
+  ],
+  "similarity_distribution": {
+    "pairs": 92416,
+    "min": 0.34461440160147816,
+    "p01": 0.4395586574321159,
+    "p05": 0.48279305103890713,
+    "median": 0.5796517528869545,
+    "mean": 0.5772021377282976,
+    "p95": 0.6603408407817575,
+    "max": 0.9816158414713438
+  },
+  "within_promise": [
+    {
+      "phase": "Phase 1",
+      "model": "SVM",
+      "n_train": 2941,
+      "n_test": 736,
+      "accuracy": 0.8600543478260869,
+      "precision_w": 0.8594498555297385,
+      "recall_w": 0.8600543478260869,
+      "f1_w": 0.8596175377973957,
+      "f1_macro": 0.8514637505951599
+    },
+    {
+      "phase": "Phase 1",
+      "model": "GB",
+      "n_train": 2941,
+      "n_test": 736,
+      "accuracy": 0.7730978260869565,
+      "precision_w": 0.7708646887104319,
+      "recall_w": 0.7730978260869565,
+      "f1_w": 0.7679649706474296,
+      "f1_macro": 0.7510567409642825
+    },
+    {
+      "phase": "Phase 1",
+      "model": "RF",
+      "n_train": 2941,
+      "n_test": 736,
+      "accuracy": 0.7595108695652174,
+      "precision_w": 0.7564795496474409,
+      "recall_w": 0.7595108695652174,
+      "f1_w": 0.7540706575125453,
+      "f1_macro": 0.7361499589860958
+    },
+    {
+      "phase": "Phase 2",
+      "model": "GB",
+      "n_train": 1135,
+      "n_test": 284,
+      "accuracy": 0.6690140845070423,
+      "precision_w": 0.6993475938139382,
+      "recall_w": 0.6690140845070423,
+      "f1_w": 0.6620109936019611,
+      "f1_macro": 0.6214668483464794
+    },
+    {
+      "phase": "Phase 2",
+      "model": "RF",
+      "n_train": 1135,
+      "n_test": 284,
+      "accuracy": 0.5352112676056338,
+      "precision_w": 0.5682010724634892,
+      "recall_w": 0.5352112676056338,
+      "f1_w": 0.513417716638512,
+      "f1_macro": 0.4299499330523998
+    }
+  ],
+  "cross_domain": [
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 1",
+      "model": "SVM",
+      "n_train": 2466,
+      "n_test": 3677,
+      "accuracy": 0.5251563774816427,
+      "precision_w": 0.694546923590515,
+      "recall_w": 0.5251563774816427,
+      "f1_w": 0.4866664002132513,
+      "f1_macro": 0.507772995591147,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 1",
+      "model": "SVM",
+      "n_train": 3677,
+      "n_test": 617,
+      "accuracy": 0.7876823338735819,
+      "precision_w": 0.8225372578035514,
+      "recall_w": 0.7876823338735819,
+      "f1_w": 0.7884770608204135,
+      "f1_macro": 0.7875394616134772,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 1",
+      "model": "SVM",
+      "n_train": 5407,
+      "n_test": 736,
+      "accuracy": 0.8532608695652174,
+      "precision_w": 0.8544812573858975,
+      "recall_w": 0.8532608695652174,
+      "f1_w": 0.8537095505566926,
+      "f1_macro": 0.8461717098999094,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 1",
+      "model": "GB",
+      "n_train": 2466,
+      "n_test": 3677,
+      "accuracy": 0.5651346206146315,
+      "precision_w": 0.7061272684841492,
+      "recall_w": 0.5651346206146315,
+      "f1_w": 0.5435653676570459,
+      "f1_macro": 0.5571412140422028,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 1",
+      "model": "GB",
+      "n_train": 3677,
+      "n_test": 617,
+      "accuracy": 0.7974068071312804,
+      "precision_w": 0.840067405310281,
+      "recall_w": 0.7974068071312804,
+      "f1_w": 0.797722949015264,
+      "f1_macro": 0.7973876470170995,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 1",
+      "model": "GB",
+      "n_train": 5407,
+      "n_test": 736,
+      "accuracy": 0.779891304347826,
+      "precision_w": 0.7859783035249062,
+      "recall_w": 0.779891304347826,
+      "f1_w": 0.7816348162831099,
+      "f1_macro": 0.7718711494455202,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 1",
+      "model": "RF",
+      "n_train": 2466,
+      "n_test": 3677,
+      "accuracy": 0.5711177590426979,
+      "precision_w": 0.6996454145315485,
+      "recall_w": 0.5711177590426979,
+      "f1_w": 0.5536798031610334,
+      "f1_macro": 0.5652271156982998,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 1",
+      "model": "RF",
+      "n_train": 3677,
+      "n_test": 617,
+      "accuracy": 0.8233387358184765,
+      "precision_w": 0.8511612258273751,
+      "recall_w": 0.8233387358184765,
+      "f1_w": 0.8243413066863919,
+      "f1_macro": 0.82297416459378,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 1",
+      "model": "RF",
+      "n_train": 5407,
+      "n_test": 736,
+      "accuracy": 0.7785326086956522,
+      "precision_w": 0.7824388987469675,
+      "recall_w": 0.7785326086956522,
+      "f1_w": 0.7798471384511672,
+      "f1_macro": 0.7693309004070473,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 2",
+      "model": "SVM",
+      "n_train": 1308,
+      "n_test": 1419,
+      "accuracy": 0.4312896405919662,
+      "precision_w": 0.4202338194689356,
+      "recall_w": 0.4312896405919662,
+      "f1_w": 0.38076402846513435,
+      "f1_macro": 0.3281530486686603,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 2",
+      "model": "SVM",
+      "n_train": 1419,
+      "n_test": 328,
+      "accuracy": 0.6158536585365854,
+      "precision_w": 0.6202596271355755,
+      "recall_w": 0.6158536585365854,
+      "f1_w": 0.6082384254852652,
+      "f1_macro": 0.49391361804128014,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 2",
+      "model": "SVM",
+      "n_train": 2443,
+      "n_test": 284,
+      "accuracy": 0.75,
+      "precision_w": 0.7662353005986634,
+      "recall_w": 0.75,
+      "f1_w": 0.7437386027492846,
+      "f1_macro": 0.6860636037631835,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 2",
+      "model": "GB",
+      "n_train": 1308,
+      "n_test": 1419,
+      "accuracy": 0.37420718816067655,
+      "precision_w": 0.3333316108977387,
+      "recall_w": 0.37420718816067655,
+      "f1_w": 0.3375307095396821,
+      "f1_macro": 0.27357001934863795,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 2",
+      "model": "GB",
+      "n_train": 1419,
+      "n_test": 328,
+      "accuracy": 0.5975609756097561,
+      "precision_w": 0.5592345531929918,
+      "recall_w": 0.5975609756097561,
+      "f1_w": 0.5538661464444443,
+      "f1_macro": 0.4236323218253027,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 2",
+      "model": "GB",
+      "n_train": 2443,
+      "n_test": 284,
+      "accuracy": 0.6443661971830986,
+      "precision_w": 0.6672664900593398,
+      "recall_w": 0.6443661971830986,
+      "f1_w": 0.6360196388590156,
+      "f1_macro": 0.5827845834228813,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "A: Gemini -> PROMISE",
+      "phase": "Phase 2",
+      "model": "RF",
+      "n_train": 1308,
+      "n_test": 1419,
+      "accuracy": 0.383368569415081,
+      "precision_w": 0.34823646256399987,
+      "recall_w": 0.383368569415081,
+      "f1_w": 0.32237193210651205,
+      "f1_macro": 0.23117422351788153,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "B: PROMISE -> Gemini",
+      "phase": "Phase 2",
+      "model": "RF",
+      "n_train": 1419,
+      "n_test": 328,
+      "accuracy": 0.5365853658536586,
+      "precision_w": 0.5180235494524571,
+      "recall_w": 0.5365853658536586,
+      "f1_w": 0.4910481062069361,
+      "f1_macro": 0.33304932687419075,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    },
+    {
+      "experiment": "C: Combined -> PROMISE held-out",
+      "phase": "Phase 2",
+      "model": "RF",
+      "n_train": 2443,
+      "n_test": 284,
+      "accuracy": 0.5845070422535211,
+      "precision_w": 0.5678568254216882,
+      "recall_w": 0.5845070422535211,
+      "f1_w": 0.5521609972051537,
+      "f1_macro": 0.44058185727121035,
+      "shared_subcategories": "Availability; Legal Compliance; Maintainability; Operational; Performance; Portability; Reliability; Scalability; Security; Usability"
+    }
+  ],
+  "comparison_counts": {
+    "DIFFERENT": 127,
+    "MATCH": 28,
+    "NEW (was [VERIFY])": 2
+  },
+  "runtime_minutes": 355.3
+}

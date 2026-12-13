@@ -1,0 +1,136 @@
+[   0.0 min] Environment: {'python': '3.13.16', 'platform': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'numpy': '2.4.6', 'pandas': '2.2.3', 'scikit-learn': '1.6.1', 'gensim': '4.4.0', 'nltk': '3.10.4', 'imbalanced-learn': '0.14.2', 'statsmodels': '0.15.0', 'scipy': '1.16.3', 'seed': 42, 'started': '2026-12-09 17:23:47'}
+[   0.0 min] Synthetic dataset downloaded from GitHub
+[   0.0 min] Synthetic dataset md5: 0031d3805c50d5c8fef8838138423b20 (expected 0031d3805c50d5c8fef8838138423b20) MATCH
+[   0.0 min] Synthetic raw shape: (3357, 4)
+[   0.7 min] PROMISE+ file: /content/Promise+.arff md5: f9227908ff871ccf9a30f53aa61c921a
+[   0.9 min] Cleaning report: {'original_size': 3357, 'dropped_missing': 0, 'dropped_truncated': 8, 'dropped_normalised_near_dups': 266, 'merged_regulatory_to_legal': 2, 'dropped_full_duplicates': 0, 'text_label_conflicts': 0, 'dropped_text_duplicates_final': 0, 'final_size': 3083}
+[   0.9 min] Corpus: {'rows': 3083, 'FR': 1282, 'NFR': 1801, 'n_subcategories_nfr': 14, 'mean_words': np.float64(16.6), 'median_words': 14.0, 'min_words': 5, 'max_words': 72, 'distinct_modules': 164, 'shall_pct': np.float64(98.2), 'the_system_shall_prefix_pct': np.float64(72.0), 'non_ascii_rows': 0}
+[   1.1 min] Preprocessing done. Example: The system shall allow users to register with an email address. -> system shall allow user register email address
+[   1.2 min] Split: 2466 train / 617 test | test FR 256 test NFR 361
+[   1.3 min] Hybrid feature matrices: (2466, 3100) (617, 3100)
+[   1.4 min] PROMISE+ parsed: {'rows': 3677, 'projects': 88, 'class_codes': {'F': 2258, 'SE': 237, 'US': 212, 'L': 209, 'PE': 163, 'O': 157, 'SC': 95, 'LF': 89, 'PO': 76, 'MN': 75, 'A': 71, 'FT': 35}, 'unknown_codes': [], 'FR': 2258, 'NFR': 1419, 'mean_words': np.float64(22.7), 'median_words': 18.0, 'max_words': 208}
+[   1.8 min] Device: cuda Tesla T4
+[   7.1 min] Reference thesis models: P1 SVM wF1 0.9561 | P2 GB wF1 0.8358
+[   7.4 min] E1: Synthetic split Phase 1 Thesis: hybrid + linear SVM wF1 0.9561 macroF1 0.9546
+[   7.4 min] E1: Synthetic split Phase 2 Thesis: hybrid + Gradient Boosting wF1 0.8358 macroF1 0.7564
+[   7.7 min] E1: Synthetic split Phase 1 SBERT + Logistic Regression wF1 0.9482 macroF1 0.9467
+[   7.8 min] E1: Synthetic split Phase 2 SBERT + Logistic Regression wF1 0.8926 macroF1 0.8477
+[  10.2 min] E1: Synthetic split Phase 1 Fine-tuned BERT wF1 0.9675 macroF1 0.9665
+[  12.4 min] E1: Synthetic split Phase 2 Fine-tuned BERT wF1 0.8985 macroF1 0.8261
+[  14.2 min] E1: Within PROMISE+ Phase 1 Thesis: hybrid + linear SVM wF1 0.8608 macroF1 0.8526
+[  14.2 min] E1: Within PROMISE+ Phase 2 Thesis: hybrid + Gradient Boosting wF1 0.6548 macroF1 0.6052
+[  14.3 min] E1: Within PROMISE+ Phase 1 SBERT + Logistic Regression wF1 0.8087 macroF1 0.8005
+[  14.3 min] E1: Within PROMISE+ Phase 2 SBERT + Logistic Regression wF1 0.7006 macroF1 0.6368
+[  16.9 min] E1: Within PROMISE+ Phase 1 Fine-tuned BERT wF1 0.8999 macroF1 0.895
+[  19.1 min] E1: Within PROMISE+ Phase 2 Fine-tuned BERT wF1 0.7716 macroF1 0.7073
+[  19.1 min] E1: Cross-domain A: Synthetic -> PROMISE+ Phase 1 SBERT + Logistic Regression wF1 0.5496 macroF1 0.5549
+[  21.4 min] E1: Cross-domain A: Synthetic -> PROMISE+ Phase 1 Fine-tuned BERT wF1 0.4996 macroF1 0.5171
+[  21.5 min] E1: Cross-domain B: PROMISE+ -> Synthetic Phase 1 SBERT + Logistic Regression wF1 0.8132 macroF1 0.8095
+[  24.6 min] E1: Cross-domain B: PROMISE+ -> Synthetic Phase 1 Fine-tuned BERT wF1 0.7391 macroF1 0.7391
+[  24.7 min] E1: Cross-domain C: Combined -> PROMISE+ held-out Phase 1 SBERT + Logistic Regression wF1 0.8083 macroF1 0.7992
+[  29.3 min] E1: Cross-domain C: Combined -> PROMISE+ held-out Phase 1 Fine-tuned BERT wF1 0.8881 macroF1 0.8832
+[  29.4 min] E1: Cross-domain A: Synthetic -> PROMISE+ Phase 2 SBERT + Logistic Regression wF1 0.4543 macroF1 0.367
+[  31.7 min] E1: Cross-domain A: Synthetic -> PROMISE+ Phase 2 Fine-tuned BERT wF1 0.4601 macroF1 0.4009
+[  31.8 min] E1: Cross-domain B: PROMISE+ -> Synthetic Phase 2 SBERT + Logistic Regression wF1 0.6555 macroF1 0.5546
+[  33.9 min] E1: Cross-domain B: PROMISE+ -> Synthetic Phase 2 Fine-tuned BERT wF1 0.6494 macroF1 0.5313
+[  34.0 min] E1: Cross-domain C: Combined -> PROMISE+ held-out Phase 2 SBERT + Logistic Regression wF1 0.6967 macroF1 0.6611
+[  36.1 min] E1: Cross-domain C: Combined -> PROMISE+ held-out Phase 2 Fine-tuned BERT wF1 0.7044 macroF1 0.6335
+[  37.9 min] E1: Synthetic split Phase 1 Zero-shot LLM (Qwen2.5-1.5B-Instruct) wF1 0.6193 macroF1 0.6281
+[  38.1 min] E1: Synthetic split Phase 2 Zero-shot LLM (Qwen2.5-1.5B-Instruct) wF1 0.6303 macroF1 0.4999
+[  38.5 min] E1: Within PROMISE+ Phase 1 Zero-shot LLM (Qwen2.5-1.5B-Instruct) wF1 0.6436 macroF1 0.6033
+[  38.6 min] E1: Within PROMISE+ Phase 2 Zero-shot LLM (Qwen2.5-1.5B-Instruct) wF1 0.4356 macroF1 0.3556
+[  58.1 min] E2 beta search Hybrid, Word2Vec block normalised {0.25: 0.9655, 0.5: 0.9635, 1.0: 0.9635, 2.0: 0.9574} -> 0.25
+[  58.3 min] E2 beta search TF-IDF + SBERT {0.25: 0.9595, 0.5: 0.9595, 1.0: 0.9615, 2.0: 0.9574} -> 1.0
+[  58.4 min] E2: Phase 1 TF-IDF only Linear SVM 0.9495
+[  58.4 min] E2: Phase 2 TF-IDF only Linear SVM 0.8829
+[  58.7 min] E2: Phase 1 TF-IDF only Gradient Boosting 0.9181
+[  60.8 min] E2: Phase 2 TF-IDF only Gradient Boosting 0.8091
+[  60.8 min] E2: Phase 1 Hybrid (thesis) Linear SVM 0.9561
+[  60.9 min] E2: Phase 2 Hybrid (thesis) Linear SVM 0.891
+[  61.4 min] E2: Phase 1 Hybrid (thesis) Gradient Boosting 0.9217
+[  65.0 min] E2: Phase 2 Hybrid (thesis) Gradient Boosting 0.8358
+[  65.1 min] E2: Phase 1 Hybrid, Word2Vec block normalised Linear SVM 0.9479
+[  65.2 min] E2: Phase 2 Hybrid, Word2Vec block normalised Linear SVM 0.8855
+[  69.4 min] E2: Phase 2 Hybrid, Word2Vec block normalised Gradient Boosting 0.8246
+[  69.5 min] E2: Phase 1 TF-IDF + SBERT Linear SVM 0.9691
+[  69.5 min] E2: Phase 2 TF-IDF + SBERT Linear SVM 0.913
+[  79.2 min] E2: Phase 2 TF-IDF + SBERT Gradient Boosting 0.8616
+[  79.2 min] E2: Phase 1 SBERT only Linear SVM 0.9513
+[  79.2 min] E2: Phase 2 SBERT only Linear SVM 0.8671
+[  86.4 min] E2: Phase 2 SBERT only Gradient Boosting 0.8017
+[  86.5 min] E2 cross: A Phase 1 TF-IDF only 0.4118
+[  86.8 min] E2 cross: B Phase 1 TF-IDF only 0.7381
+[  87.3 min] E2 cross: C Phase 1 TF-IDF only 0.8533
+[  87.4 min] E2 cross: A Phase 2 TF-IDF only 0.3293
+[  87.5 min] E2 cross: B Phase 2 TF-IDF only 0.5291
+[  87.6 min] E2 cross: C Phase 2 TF-IDF only 0.7131
+[  87.8 min] E2 cross: A Phase 1 Hybrid (thesis) 0.4868
+[  88.1 min] E2 cross: B Phase 1 Hybrid (thesis) 0.7852
+[  88.5 min] E2 cross: C Phase 1 Hybrid (thesis) 0.8497
+[  88.6 min] E2 cross: A Phase 2 Hybrid (thesis) 0.3845
+[  88.7 min] E2 cross: B Phase 2 Hybrid (thesis) 0.5976
+[  88.8 min] E2 cross: C Phase 2 Hybrid (thesis) 0.7404
+[  89.0 min] E2 cross: A Phase 1 Hybrid, Word2Vec block normalised 0.4401
+[  89.3 min] E2 cross: B Phase 1 Hybrid, Word2Vec block normalised 0.7568
+[  89.7 min] E2 cross: C Phase 1 Hybrid, Word2Vec block normalised 0.852
+[  89.8 min] E2 cross: A Phase 2 Hybrid, Word2Vec block normalised 0.3421
+[  89.9 min] E2 cross: B Phase 2 Hybrid, Word2Vec block normalised 0.5501
+[  90.0 min] E2 cross: C Phase 2 Hybrid, Word2Vec block normalised 0.7166
+[  90.2 min] E2 cross: A Phase 1 TF-IDF + SBERT 0.5065
+[  90.4 min] E2 cross: B Phase 1 TF-IDF + SBERT 0.8001
+[  90.9 min] E2 cross: C Phase 1 TF-IDF + SBERT 0.8805
+[  91.0 min] E2 cross: A Phase 2 TF-IDF + SBERT 0.4658
+[  91.0 min] E2 cross: B Phase 2 TF-IDF + SBERT 0.6739
+[  91.1 min] E2 cross: C Phase 2 TF-IDF + SBERT 0.7592
+[  91.2 min] E2 cross: A Phase 1 SBERT only 0.5415
+[  91.2 min] E2 cross: B Phase 1 SBERT only 0.7854
+[  91.2 min] E2 cross: C Phase 1 SBERT only 0.7948
+[  91.2 min] E2 cross: A Phase 2 SBERT only 0.4647
+[  91.2 min] E2 cross: B Phase 2 SBERT only 0.6394
+[  91.2 min] E2 cross: C Phase 2 SBERT only 0.6707
+[  91.3 min] E3 gold trace projects:
+   n_fr n_nfr gold_links   density fr_types_ok
+1    20     8         68     0.425        True
+2    11    29         99  0.310345        True
+3    47    33        235  0.151515        True
+4    25    30        124  0.165333        True
+5    36    37        122  0.091592        True
+6    27    46         59  0.047504        True
+7    15     8         27     0.225        True
+8    20    73         45  0.030822        True
+9    16     8         26  0.203125        True
+10   38    15        201  0.352632        True
+[  91.6 min] E3 summary:
+                                      MAP     MRR     P@1     P@3  ROC_AUC  tau_F1  topk_F1  tau0.30_F1  tau0.30_share_kept
+method                                                                                                                     
+Thesis hybrid (as in thesis)       0.3683  0.4541  0.2977  0.2556   0.5477  0.3119   0.2438      0.3178              0.9676
+Hybrid, Word2Vec block normalised  0.3714  0.4834  0.3441  0.2606   0.5420  0.3050   0.2431      0.3162              1.0000
+TF-IDF (thesis settings)           0.3722  0.4806  0.3341  0.2630   0.5429  0.3162   0.2445      0.1600              0.0799
+Word2Vec average                   0.3639  0.4482  0.2681  0.2682   0.5572  0.3162   0.2570      0.3162              1.0000
+BM25                               0.4219  0.5632  0.3963  0.3339   0.5828  0.3143   0.2878      0.3004              0.3992
+SBERT                              0.4146  0.5351  0.3777  0.3097   0.6132  0.3054   0.2851      0.3139              0.4059
+Random ranking                     0.3242  0.4003  0.2199  0.2205   0.5000     NaN      NaN         NaN                 NaN
+Accept all pairs                      NaN     NaN     NaN     NaN      NaN  0.3162      NaN         NaN                 NaN
+[  91.7 min] E4 learning curve fraction 0.0 rep 0 done
+[  91.8 min] E4 learning curve fraction 0.02 rep 0 done
+[  92.0 min] E4 learning curve fraction 0.02 rep 1 done
+[  92.1 min] E4 learning curve fraction 0.02 rep 2 done
+[  92.2 min] E4 learning curve fraction 0.05 rep 0 done
+[  92.3 min] E4 learning curve fraction 0.05 rep 1 done
+[  92.5 min] E4 learning curve fraction 0.05 rep 2 done
+[  92.6 min] E4 learning curve fraction 0.1 rep 0 done
+[  92.8 min] E4 learning curve fraction 0.1 rep 1 done
+[  93.0 min] E4 learning curve fraction 0.1 rep 2 done
+[  93.2 min] E4 learning curve fraction 0.25 rep 0 done
+[  93.4 min] E4 learning curve fraction 0.25 rep 1 done
+[  93.7 min] E4 learning curve fraction 0.25 rep 2 done
+[  94.1 min] E4 learning curve fraction 0.5 rep 0 done
+[  94.5 min] E4 learning curve fraction 0.5 rep 1 done
+[  94.9 min] E4 learning curve fraction 0.5 rep 2 done
+[  95.8 min] E4 learning curve fraction 1.0 rep 0 done
+[  96.0 min] E4b style ablation: original text TF-IDF only 0.4118
+[  96.1 min] E4b style ablation: original text Hybrid (thesis) 0.4868
+[  96.3 min] E4b style ablation: generic frame removed TF-IDF only 0.4656
+[  96.4 min] E4b style ablation: generic frame removed Hybrid (thesis) 0.5278
+[  96.5 min] E4c: {'domain_classifier_accuracy_mean': 0.9383746012216715, 'domain_classifier_accuracy_sd': 0.014040476535199752, 'top_terms_synthetic': ['system shall', 'shall', 'system', 'allow administrator', 'shall designed', 'code', 'shall use', 'manage', 'mechanism', 'clear', 'page shall', 'order', 'api', 'handle', 'email', 'shall allow', 'checkout', 'least', 'securely', 'designed'], 'top_terms_PROMISE+': ['must', 'will', 'product shall', 'capable', 'shall capable', 'information', 'ability', 'should', 'duap', 'application', 'any', 'can', 'duap system', 'data', 'interface', 'train', 'may', 'capability', 'meeting', 'vcd'], 'promise_tokens_unseen_in_synthetic_training_pct': np.float64(28.6), 'style': {'synthetic_shall_pct': np.float64(98.2), 'promise_shall_pct': np.float64(52.2), 'synthetic_the_system_shall_pct': np.float64(72.0), 'promise_the_system_shall_pct': np.float64(14.6), 'synthetic_mean_words': np.float64(16.6), 'promise_mean_words': np.float64(22.7)}}
+[  96.5 min] Annotation samples: K1 300 de3173550ae922f36773f0f36c500982 | K2 200 4d1d565144bdd33869c61f13f87a664d

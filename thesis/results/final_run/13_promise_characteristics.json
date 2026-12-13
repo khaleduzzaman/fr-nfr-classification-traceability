@@ -1,0 +1,24 @@
+{
+  "rows": 3677,
+  "projects": 88,
+  "class_codes": {
+    "F": 2258,
+    "SE": 237,
+    "US": 212,
+    "L": 209,
+    "PE": 163,
+    "O": 157,
+    "SC": 95,
+    "LF": 89,
+    "PO": 76,
+    "MN": 75,
+    "A": 71,
+    "FT": 35
+  },
+  "unknown_codes": [],
+  "FR": 2258,
+  "NFR": 1419,
+  "mean_words": 22.7,
+  "median_words": 18.0,
+  "max_words": 208
+}

@@ -1,0 +1,44 @@
+true,predicted,count
+Usability,Security,4
+Performance,Scalability,3
+Reliability,Availability,3
+Supportability,Usability,3
+Interoperability,Usability,2
+Maintainability,Portability,2
+Operational,Security,2
+Legal Compliance,Operational,2
+Availability,Operational,2
+Legal Compliance,Security,2
+Interoperability,Portability,2
+Portability,Usability,2
+Performance,Usability,2
+Scalability,Performance,2
+Maintainability,Supportability,2
+Maintainability,Usability,2
+Availability,Security,1
+Availability,Performance,1
+Interoperability,Security,1
+Legal Compliance,Supportability,1
+Installability,Security,1
+Installability,Supportability,1
+Maintainability,Interoperability,1
+Operational,Interoperability,1
+Maintainability,Security,1
+Maintainability,Legal Compliance,1
+Legal Compliance,Usability,1
+Operational,Usability,1
+Operational,Maintainability,1
+Operational,Performance,1
+Operational,Scalability,1
+Operational,Legal Compliance,1
+Security,Legal Compliance,1
+Reliability,Operational,1
+Reliability,Legal Compliance,1
+Security,Supportability,1
+Security,Operational,1
+Supportability,Reliability,1
+Security,Usability,1
+Testability,Maintainability,1
+Usability,Maintainability,1
+Usability,Reliability,1
+Usability,Supportability,1

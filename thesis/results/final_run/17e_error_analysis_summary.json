@@ -1,0 +1,8 @@
+{
+  "phase1_errors": 26,
+  "phase1_mean_selfval_confidence_errors": 0.35384615384615375,
+  "phase1_mean_selfval_confidence_correct": 0.465214326001128,
+  "phase2_gb_errors": 64,
+  "phase2_mean_selfval_confidence_errors": 0.24734623015873014,
+  "phase2_mean_selfval_confidence_correct": 0.4216998022553578
+}

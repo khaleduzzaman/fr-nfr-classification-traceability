@@ -1,0 +1,9 @@
+,Requirement Text,Type,Subcategory
+410,Administrators shall be able to export reports in various,FR,Functional Requirement
+947,"Wishlist operations (adding, removing, viewing) shall be performed",NFR,Performance
+1119,The system shall provide a Frequently Asked Questions (FAQ) section,FR,Functional Requirement
+1914,"The system shall be designed using a modular architecture, with well-defined components, interfaces, and dependencies, promoting code reusability, maintainability, testability, and scalability, and minimizing the impact of changes in one part of the system on other parts",NFR,Maintainability
+2350,"All interactive elements (buttons, links, form fields, menus)",NFR,Usability
+2371,"The system shall use a dependency management system (e.g., Maven, npm, pip, Composer, Bundler) to manage external libraries and frameworks, ensuring consistent versions across environments, simplifying updates, resolving dependency conflicts, and avoiding ""dependency hell.""",NFR,Maintainability
+2475,"The system shall implement appropriate measures to protect against clickjacking attacks, such as using X",NFR,Security
+3356,The system shall employ,NFR,Security

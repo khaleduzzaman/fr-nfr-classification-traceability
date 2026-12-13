@@ -1,0 +1,3 @@
+pipeline,n_test,end_to_end_accuracy,end_to_end_f1_w,end_to_end_f1_macro,true_NFR_items_reaching_phase2,FR_items_wrongly_sent_to_phase2
+SVM -> GB,617,0.8573743922204214,0.8580137567593686,0.7284994840591141,354,19
+SVM -> RF,617,0.8363047001620746,0.8317917722421704,0.6441459872418676,354,19

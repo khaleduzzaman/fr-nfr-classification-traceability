@@ -1,0 +1,12 @@
+{
+  "betas_tried": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "best_beta_on_validation": {
+    "Hybrid, Word2Vec block normalised": 0.25,
+    "TF-IDF + SBERT": 1.0
+  }
+}

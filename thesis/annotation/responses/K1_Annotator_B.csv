@@ -1,0 +1,301 @@
+ID,Requirement,Type (FR/NFR),NFR category,Note
+L001,The system shall be designed to prevent data loss in the event of a power outage.,NFR,Availability,Preventing data loss during outage supports continuity/recovery.
+L002,The system shall provide a mechanism for simulating different device types and screen sizes during testing.,NFR,Testability,
+L003,The system shall have a documented procedure for handling data breaches and notifying affected users.,NFR,Legal Compliance,"Breach notification is often mandated by privacy regulations (e.g., GDPR)."
+L004,"The system shall allow users to share a product page on social media (Facebook, Twitter, etc.).",FR,,
+L005,Access to all system resources shall be controlled through a robust role-based access control (RBAC) system.,NFR,Security,
+L006,The system shall be able to handle a 10x increase in the number of products within the next two years.,NFR,Scalability,
+L007,The system shall use open standards and protocols where possible.,NFR,Interoperability,
+L008,"The system shall support importing and exporting data in standard formats (e.g., CSV, XML, JSON).",FR,,"Functional capability to import/export files, though supporting interoperability."
+L009,"The system shall provide a reporting module for administrators (sales, inventory, customer activity).",FR,,
+L010,Database backups shall complete within 1 hour.,NFR,Performance,Time bound (within 1 hour) on backup job execution.
+L011,The system shall use parameterized queries or prepared statements with appropriate escaping and encoding to prevent SQL injection vulnerabilities.,NFR,Security,
+L012,The system shall display a preview of the shopping cart contents (mini-cart) on all pages.,FR,,
+L013,The system shall be able to handle a 10x increase in traffic within the next year without requiring significant architectural changes.,NFR,Scalability,
+L014,"The order history shall display relevant information for each order, such as order number, date, total amount, order status, and shipping details.",FR,,
+L015,"The system shall be deployable on a cloud platform (e.g., AWS, Azure, Google Cloud) using containerization technologies (e.g., Docker, Kubernetes) and infrastructure-as-code principles, enabling easy deployment, scaling, and portability across different cloud providers and environments.",NFR,Operational,Cloud deployment and IaC administration; also spans Portability and Scalability.
+L016,The system shall automatically scale resources up or down based on demand.,NFR,Scalability,
+L017,"The system shall provide sufficient color contrast between text and background to ensure readability for users with visual impairments, meeting or exceeding the WCAG contrast ratio requirements (at least 4.5:1 for normal text and 3:1 for large text and graphical elements).",NFR,Usability,Also aligns with Legal Compliance for accessibility standards.
+L018,"The system shall be designed to be reliable and fault-tolerant, minimizing the risk of failures and ensuring continuous operation.",NFR,Reliability,
+L019,"The system shall automatically back up all critical data (database, files, configurations) on a daily basis (at a minimum), and the backups shall be stored securely in a geographically separate location (offsite backups) to protect against data loss due to hardware failures, natural disasters, or other unforeseen events.",NFR,Reliability,Protects against data loss from hardware failure/disasters.
+L020,"The system shall be continuously monitored for performance bottlenecks, and regular performance testing and tuning shall be conducted.",NFR,Performance,Focused on identifying performance bottlenecks and tuning.
+L021,The system shall have a comprehensive disaster recovery plan with a Recovery Time Objective (RTO) of less than 15 minutes.,NFR,Availability,
+L022,"The system shall be designed and implemented in accordance with accessibility guidelines (e.g., WCAG).",NFR,Legal Compliance,Compliance with accessibility standards/guidelines (WCAG).
+L023,"Support requests shall be resolved within a defined timeframe (e.g., 8 hours for high-priority issues, 24 hours for medium-priority issues).",NFR,Supportability,
+L024,Support staff shall have access to relevant system logs and monitoring data.,NFR,Supportability,
+L025,The system shall be able to handle large data volumes when exchanging data with external systems.,NFR,Performance,Handling large data volumes during exchange.
+L026,The system shall display a notification to the user when an item is added or removed from the wishlist.,FR,,
+L027,The system's components shall expose metrics that can be used for monitoring and performance testing.,NFR,Testability,Metrics exposed for monitoring and performance testing.
+L028,"The website and mobile app shall have a clean, intuitive, and user-friendly interface.",NFR,Usability,
+L029,All system logs should be stored for at least one year.,NFR,Security,Long-term log retention supports audit and compliance.
+L030,All sensitive data shall be encrypted in transit and at rest.,NFR,Security,
+L031,The system shall provide customer support via phone (during business hours).,NFR,Supportability,Channel for resolving user issues.
+L032,The mobile app shall load quickly and respond efficiently to user actions.,NFR,Performance,
+L033,The system shall allow users to view the details of a specific order.,FR,,
+L034,The system shall implement breadcrumb navigation for easy browsing.,NFR,Usability,Navigation aid for easy browsing.
+L035,The database shall be designed to handle a large number of concurrent read and write operations without performance degradation.,NFR,Performance,
+L036,The system shall be designed following the data security standards.,NFR,Security,
+L037,"The system shall integrate with a knowledge base or help center to provide users with self-service support resources (articles, tutorials, troubleshooting guides).",NFR,Supportability,Self-service support resources for resolving issues.
+L038,"The system shall check for and report any missing dependencies (e.g., operating system components, libraries, frameworks) or configuration errors during installation.",NFR,Installability,
+L039,The system shall allow administrators to track the status of shipments.,FR,,
+L040,The system shall have a documented disaster recovery plan with a Recovery Time Objective (RTO) of 30 minutes.,NFR,Availability,
+L041,"The system shall provide a mechanism for easily upgrading to newer versions, with minimal downtime and a clear process for migrating data and configurations.",NFR,Installability,
+L042,"The system shall automatically detect and recover from failures without requiring manual intervention (self-healing capabilities), using techniques such as automatic restarts, health checks, circuit breakers, and automated rollback mechanisms.",NFR,Reliability,
+L043,"The search function shall support auto-completion, suggesting relevant search terms as the user types, and shall handle spelling mistakes and variations gracefully, providing ""did you mean"" suggestions or alternative search results.",NFR,Usability,Forgiving search interface assisting user input.
+L044,The system shall provide a search functionality within the admin panel.,FR,,
+L045,"Scheduled maintenance windows shall be minimized and scheduled during off-peak hours (e.g., between 3:00 AM and 4:00 AM local time), with advance notice provided to users (at least 24 hours in advance), and shall not exceed 2 minutes per month.",NFR,Operational,Scheduling and administering maintenance windows.
+L046,"The system shall automatically switch to backup systems in case of a primary system failure, with minimal interruption to service.",NFR,Reliability,Fault tolerance/failover upon primary failure.
+L047,"The system shall enforce a strong password policy for user accounts (minimum length, complexity requirements, regular changes).",NFR,Security,
+L048,"The system shall automatically scale resources (e.g., CPU, memory, network bandwidth, database connections) up or down based on demand, optimizing resource utilization and cost, and ensuring responsiveness under varying load conditions.",NFR,Scalability,
+L049,"The system shall be designed to minimize dependencies on specific third-party systems and to allow for easy integration with alternative systems or services, providing flexibility and avoiding vendor lock-in.",NFR,Portability,Minimizing platform/third-party dependencies.
+L050,The system shall be able to accommodate a 10x increase in user traffic within a 6-month timeframe without major architectural changes.,NFR,Scalability,
+L051,"The system shall respond to all user interface actions (clicks, form submissions, page navigations) within 500 milliseconds on average and 1.5 seconds at the 99th percentile.",NFR,Performance,
+L052,"The system shall adhere to a consistent coding style guide and naming conventions throughout the codebase, promoting readability, understandability, and consistency, and using automated linters and code formatters (e.g., ESLint, Prettier, Black) to enforce the style guide.",NFR,Maintainability,
+L053,"The system shall regularly update and patch all software components (operating system, web server, database, application frameworks, third-party libraries) to address known security vulnerabilities in a timely manner (e.g., within 24 hours for critical vulnerabilities).",NFR,Security,Patching to address known security vulnerabilities.
+L054,The product review system shall be available 99.9% of the time.,NFR,Availability,
+L055,"The system shall provide sufficient color contrast between text and background to ensure readability for users with visual impairments, meeting or exceeding the WCAG contrast ratio requirements.",NFR,Usability,
+L056,The system shall provide mechanisms for easily debugging and troubleshooting issues.,NFR,Maintainability,Diagnosing and correcting defects in software.
+L057,The system shall be able to integrate with existing systems within the organization.,NFR,Interoperability,
+L058,The system shall provide a mechanism for restoring data and configurations from a backup in case of an upgrade failure.,NFR,Reliability,Recovery from upgrade failure.
+L059,The system shall be compatible with a wide range of web browsers and devices.,NFR,Portability,
+L060,The system shall support different number formats based on user locale.,NFR,Usability,Adapting display formats to user locale.
+L061,Administrator accounts shall be automatically locked after 3 consecutive failed login attempts.,NFR,Security,
+L062,The system shall send email notifications for order status updates.,FR,,
+L063,The system shall optionally send email notifications to users about new products or promotions.,FR,,
+L064,The mobile app shall be compatible with a wide range of iOS and Android devices.,NFR,Portability,
+L065,"The mobile app shall be optimized for performance on various mobile devices and network conditions, ensuring smooth and responsive user interactions, minimizing battery consumption, and reducing data usage.",NFR,Performance,
+L066,The system shall provide a mechanism for users to suggest new features or improvements.,FR,,
+L067,The system shall allow users to delete their saved payment methods.,FR,,
+L068,The support team shall have access to relevant system logs and monitoring data to assist with troubleshooting.,NFR,Supportability,
+L069,The system shall display search results in a paginated list.,FR,,
+L070,"The system shall be compatible with the latest two versions of major web browsers (Chrome, Firefox, Safari, Edge) and mobile operating systems (iOS, Android).",NFR,Portability,
+L071,"The system shall be designed to minimize dependencies on specific third-party systems, allowing for easy replacement or upgrades.",NFR,Maintainability,
+L072,The system shall be reviewed and updated regularly to ensure continued compliance with evolving regulations.,NFR,Legal Compliance,
+L073,"The system shall support at least 5,000 concurrent users.",NFR,Scalability,Handling concurrent user load.
+L074,"The system shall be deployable on a cloud platform (e.g., AWS, Azure, Google Cloud) using containerization technologies (e.g., Docker, Kubernetes) and infrastructure-as-code principles, allowing for easy deployment, scaling, and portability across different cloud providers.",NFR,Portability,Cross-cloud portability using containers.
+L075,The system shall provide a mechanism for users to dispute charges or report fraudulent activity.,FR,,
+L076,The system shall use a modular architecture that allows for independent testing of individual components.,NFR,Maintainability,Modular architecture; also supports Testability.
+L077,"The system shall provide automated installation scripts or packages (e.g., installers, Docker images, package manager scripts) to simplify the installation process.",NFR,Installability,
+L078,"The system shall provide a mechanism for rolling back to a previous version in case of installation or upgrade failure, ensuring system stability and minimizing disruption.",NFR,Installability,
+L079,"The system shall be designed to gracefully handle unexpected errors and exceptions, preventing crashes, data corruption, or security vulnerabilities, and providing informative error messages to users and administrators.",NFR,Reliability,
+L080,The website shall be accessible to users with disabilities (WCAG compliant).,NFR,Legal Compliance,WCAG accessibility compliance.
+L081,The system operations team shall receive alerts.,NFR,Operational,
+L082,"The system shall support rolling deployments or blue-green deployments to minimize downtime during updates and ensure continuous availability, allowing new versions of the system to be deployed without interrupting user service or requiring a maintenance window.",NFR,Operational,Production deployment strategy (rolling/blue-green).
+L083,The system shall log all user actions and system events for auditing purposes.,NFR,Security,
+L084,The system shall have a documented process for handling user data deletion requests.,NFR,Legal Compliance,
+L085,"The system shall be easy to install and configure, with clear, concise, and step-by-step instructions.",NFR,Installability,
+L086,The system shall comply with GDPR regulations.,NFR,Legal Compliance,
+L087,"The system shall adhere to industry best practices for security, performance, and maintainability.",NFR,Security,"Multi-category quality statement (security, performance, maintainability)."
+L088,"The system shall employ redundancy and failover mechanisms at all levels (hardware, software, network, data center) to eliminate single points of failure and ensure high availability and fault tolerance.",NFR,Reliability,Redundancy and fault tolerance.
+L089,The system shall use tokenization or encryption to securely store and manage payment information for registered users who choose to save their payment methods.,NFR,Security,
+L090,The admin dashboard shall provide an overview of key system metrics.,FR,,
+L091,"Admin panel shall be accessible from mobile, and tablets.",NFR,Portability,
+L092,"The API shall use standard HTTP methods (GET, POST, PUT, DELETE) and status codes.",NFR,Interoperability,
+L093,"The system shall have a comprehensive, documented, regularly tested, and automated disaster recovery plan to ensure business continuity.",NFR,Reliability,Tested DR plan for fault recovery.
+L094,The system shall be able to handle a 5x increase in the number of users within the next year.,NFR,Scalability,
+L095,"The system shall track key e-commerce metrics (e.g., conversion rate, average order value, cart abandonment rate).",FR,,
+L096,The system shall allow users to cancel orders (within a timeframe).,FR,,
+L097,"API calls to external services (payment gateways, shipping providers) shall have an average response time of under 500 milliseconds and a maximum response time of 2 seconds.",NFR,Performance,
+L098,The system shall have a well-defined process for managing and applying security patches.,NFR,Operational,Production patch management process.
+L099,"The system shall have a well-defined process for writing, executing, and maintaining tests, integrated into the development workflow.",NFR,Testability,
+L100,"The system shall employ redundancy and failover mechanisms at all levels (hardware, software, network, data center) to eliminate single points of failure.",NFR,Availability,Redundancy/failover for continuous reachability.
+L101,"The database shall be designed to handle a large number of products, users, and orders.",NFR,Scalability,
+L102,"Critical system components (web servers, application servers, databases, load balancers, network devices) shall be deployed in a highly available and fault-tolerant configuration, with automatic failover, load balancing, and health checks, ensuring that the failure of a single component does not impact the overall system availability.",NFR,Availability,
+L103,The system shall compress product images to improve website loading speed.,NFR,Performance,
+L104,"The system shall be compatible with modern web browsers (Chrome, Firefox, Safari, Edge).",NFR,Portability,
+L105,"The system shall provide mechanisms for users to report bugs, provide feedback, and request new features.",FR,,
+L106,"The system shall be able to process at least 10,000 orders per minute during peak load.",NFR,Scalability,Peak load transaction capacity.
+L107,The system shall be designed to minimize code duplication.,NFR,Maintainability,
+L108,"The system shall integrate with social media platforms (e.g., Facebook, Instagram) for social login and sharing.",NFR,Interoperability,Integration with external social media platforms.
+L109,The system shall be designed to be easily containerized using technologies like Docker.,NFR,Installability,Packaging/containerization for deployment.
+L110,The system shall be able to exchange data with other systems using standard protocols and data formats.,NFR,Interoperability,
+L111,"The system shall have a comprehensive suite of automated tests, including unit tests (testing individual components in isolation), integration tests (testing interactions between components), and end-to-end tests (testing the entire system from user perspective), to ensure code quality, prevent regressions, and facilitate refactoring.",NFR,Testability,
+L112,The system shall have a clear process for handling feature requests.,NFR,Supportability,Process for handling user/stakeholder requests.
+L113,"The system shall support different installation options (e.g., single-server installation, multi-server installation, cloud-based installation, containerized deployment) to accommodate various deployment scenarios.",NFR,Installability,
+L114,The system shall have a well-defined incident response plan to address security breaches and data leaks promptly and effectively.,NFR,Security,
+L115,"The system shall implement multi-factor authentication (MFA) for all user accounts, requiring users to provide at least two independent factors of authentication (e.g., password, OTP, biometric).",NFR,Security,
+L116,The system shall undergo regular audits and reviews to ensure ongoing compliance.,NFR,Legal Compliance,
+L117,The system shall be designed to be easily extensible and adaptable to future requirements.,NFR,Maintainability,
+L118,The website shall provide helpful tooltips and instructions where necessary.,NFR,Usability,
+L119,"The system shall be compatible with major web browsers (Chrome, Firefox, Safari, Edge).",NFR,Portability,
+L120,The system shall provide mechanisms for monitoring system health and detecting potential issues before they cause failures.,NFR,Reliability,Detecting issues before failures occur.
+L121,"The system shall allow administrators to manage user accounts (create, edit, delete, reset passwords).",FR,,
+L122,"The system shall respond to all user interactions (clicks, form submissions, page navigation) within 0.3 seconds on average and 0.8 seconds at the 99th percentile, under normal load conditions.",NFR,Performance,
+L123,"The system shall support data import and export in standard formats (e.g., CSV, JSON, XML) to facilitate migration to other systems.",NFR,Portability,Facilitating data migration across systems.
+L124,"The system shall efficiently utilize server resources (CPU, memory, disk I/O, network bandwidth) to minimize operational costs and environmental impact, and provide resource usage metrics.",NFR,Operational,Minimizing operational costs via resource metrics.
+L125,The admin panel code shall be well-documented and maintainable.,NFR,Maintainability,
+L126,The system shall provide tools for customer support representatives to efficiently manage and resolve user issues.,NFR,Supportability,Tooling to help support staff resolve issues.
+L127,"The system shall allow administrators to set up sales and promotions (e.g., percentage discounts, buy-one-get-one-free offers).",FR,,
+L128,The system shall comply with all applicable product safety regulations.,NFR,Legal Compliance,
+L129,The system shall be compatible with major web browsers and mobile operating systems.,NFR,Portability,
+L130,"The system shall be designed to be forgiving of user errors, providing mechanisms for undoing actions (e.g., Ctrl+Z, undo buttons), correcting mistakes (e.g., edit buttons, inline validation), and recovering from errors without losing data or progress, and providing clear and helpful guidance on how to resolve errors.",NFR,Usability,
+L131,The code shall be modular and easily testable.,NFR,Testability,Modular code designed for testability.
+L132,"The system shall be able to exchange data with other systems using standard protocols and data formats (e.g., REST APIs, JSON, XML, SOAP).",NFR,Interoperability,
+L133,"Batch processing jobs (e.g., report generation, data imports/exports, inventory updates, email sending) shall be optimized to complete within predefined timeframes (e.g., large reports within 1 minute, nightly data synchronization within 5 minutes, email campaigns within 30 minutes).",NFR,Performance,
+L134,"The system shall provide clear and accurate information about products, prices, shipping costs, taxes, and return policies.",FR,,"Displaying product, pricing, tax, and policy details."
+L135,"The system shall provide tools and frameworks for performing various types of testing (e.g., performance testing, security testing, accessibility testing).",NFR,Testability,
+L136,"The system shall be designed to facilitate debugging and troubleshooting, with clear and informative error messages, comprehensive logging, and support for debugging tools.",NFR,Maintainability,Facilitating code debugging and defect resolution.
+L137,"The system shall have a well-defined and documented process for handling security incidents, including procedures for detection, containment, eradication, recovery, notification, and post-incident analysis, in compliance with relevant regulations and industry best practices.",NFR,Security,
+L138,"The system shall efficiently utilize server resources (CPU, memory, disk I/O, network bandwidth), aiming for an average CPU utilization below 50% and memory utilization below 70% under normal load conditions.",NFR,Performance,
+L139,"Database read operations (queries) shall complete within 10 milliseconds on average, and 99.9% of read operations shall complete within 50 milliseconds.",NFR,Performance,
+L140,The system shall provide a mechanism for users to request returns and refunds.,FR,,
+L141,The system shall maintain records of user consent and data processing activities.,NFR,Security,Audit records of user consent and data processing.
+L142,Code reviews shall be mandatory for all code changes before merging to the main branch.,NFR,Maintainability,
+L143,"Database read operations (queries) shall complete within 100 milliseconds on average, and 99% of read operations shall complete within 250 milliseconds.",NFR,Performance,
+L144,The system shall comply with all applicable advertising and marketing regulations.,NFR,Legal Compliance,
+L145,The system shall be designed to be reliable and fault-tolerant.,NFR,Reliability,
+L146,"The system shall provide comprehensive user documentation, including a user manual, FAQs, and tutorials.",NFR,Supportability,Self-service documentation to help users resolve issues.
+L147,The system shall provide clear and accurate product labeling and safety information.,FR,,Displaying product labeling and safety info.
+L148,"The disaster recovery plan shall have a Recovery Point Objective (RPO) of no more than 1 minute, meaning the maximum acceptable data loss is 1 minute's worth of transactions.",NFR,Availability,Disaster recovery RPO metric.
+L149,The system shall allow users to remove products from the comparison table.,FR,,
+L150,The system shall support unattended installation (silent installation) for automated deployments and large-scale installations.,NFR,Installability,
+L151,"The system shall support running tests in different environments (e.g., development, staging, production).",NFR,Testability,
+L152,The system shall be designed to minimize dependencies on specific third-party systems.,NFR,Portability,Reducing dependency on external platforms/software.
+L153,The system shall be able to handle a 50x increase in user traffic and transaction volume within a 12-month period without requiring major architectural changes or significant performance degradation.,NFR,Scalability,
+L154,The system shall have mechanism to perform regular security audits.,NFR,Security,
+L155,"The system shall have a comprehensive suite of automated tests, including unit tests, integration tests, and end-to-end tests.",NFR,Testability,
+L156,The system shall automatically lock user accounts after a small number of failed login attempts.,NFR,Security,
+L157,The system shall be able to accommodate a 10000x increase in the number of products in the catalog over the next 5 years.,NFR,Scalability,
+L158,Scheduled maintenance shall be performed during off-peak hours and shall not exceed 1 hour per month.,NFR,Operational,Off-peak maintenance scheduling.
+L159,The database shall have built in recovery mechanism.,NFR,Reliability,
+L160,"The system shall provide a mechanism for uninstalling the system cleanly, removing all installed files, configurations, and registry entries (if applicable).",NFR,Installability,
+L161,The system shall have a defined service level agreement (SLA) for uptime.,NFR,Availability,
+L162,The system shall support rolling deployments or blue-green deployments to minimize downtime during updates and ensure continuous availability.,NFR,Operational,Rolling/blue-green deployment procedure.
+L163,The product details page shall display a detailed product description.,FR,,
+L164,The system shall calculate and display taxes based on the user's shipping address.,FR,,
+L165,"Administrators shall be able to target sales and promotions to specific products, categories, or user groups.",FR,,
+L166,The system shall follow the DRY (Don't Repeat Yourself) principle.,NFR,Maintainability,
+L167,The customer service contact form shall be easily accessible from all pages of the website.,NFR,Supportability,Access to customer service contact channel.
+L168,The system shall log all customer support interactions for future reference and analysis.,NFR,Supportability,
+L169,The system shall be designed to minimize network latency and bandwidth usage.,NFR,Performance,
+L170,The system shall require users to create a strong password.,NFR,Security,
+L171,"The system shall provide a configuration wizard or tool to simplify initial setup and configuration, guiding administrators through the necessary steps.",NFR,Operational,Simplifying system configuration.
+L172,The system shall employ redundancy and failover mechanisms to ensure high availability.,NFR,Availability,
+L173,"The system shall protect all user data from unauthorized access, use, disclosure, alteration, or destruction.",NFR,Security,
+L174,The system shall allow administrators to schedule the publication of content.,FR,,
+L175,The system shall provide clear and informative error messages during installation if any issues are encountered.,NFR,Installability,
+L176,The system shall implement rate limiting to prevent brute-force attacks.,NFR,Security,
+L177,The system shall be designed for continuous integration and continuous deployment (CI/CD).,NFR,Maintainability,Continuous integration and delivery workflow.
+L178,The system shall allow administrators to view user activity logs.,FR,,
+L179,The system shall be designed to prevent user errors where possible.,NFR,Usability,
+L180,Dead code (unused code) shall be removed regularly.,NFR,Maintainability,
+L181,"The system shall be designed to handle unexpected inputs and edge cases gracefully, without crashing or compromising security.",NFR,Security,Preventing crashes and security compromises from edge inputs.
+L182,"The system shall automatically process refunds for returned items once they are received and inspected, and notify the user via email.",FR,,
+L183,"The system shall have a well-defined process for writing, executing, and maintaining tests.",NFR,Testability,
+L184,"Test results and reports shall be easily accessible, understandable, and actionable, providing clear information about test failures, code coverage, and performance metrics.",NFR,Testability,
+L185,The system shall provide a mechanism for transforming data between different formats during integration.,NFR,Interoperability,
+L186,"The system shall provide comprehensive documentation for users, administrators, and developers.",NFR,Usability,Comprehensive user/admin/developer documentation.
+L187,The system shall have a process for collecting and analyzing user feedback to improve the system.,NFR,Maintainability,Feedback-driven continuous system improvement.
+L188,The website shall load in under 3 seconds on a standard broadband connection.,NFR,Performance,
+L189,The system shall provide a mechanism for monitoring the status and performance of third-party integrations.,NFR,Interoperability,Monitoring third-party integrations.
+L190,The system shall allow users to delete billing addresses.,FR,,
+L191,The system shall provide a dashboard in the admin panel displaying key performance indicators (KPIs).,FR,,
+L192,The system should send an alert if the API response time is more than the threshold.,NFR,Performance,Monitoring API response time threshold.
+L193,The system shall have a documented process for responding to and resolving security vulnerabilities reported by external researchers or users.,NFR,Security,
+L194,The system shall undergo regular maintenance and updates to address bugs and improve reliability.,NFR,Reliability,Updates to address bugs and improve reliability.
+L195,Access to the admin panel shall require multi-factor authentication.,NFR,Security,
+L196,The system shall send email notifications to users about password resets.,FR,,
+L197,"The image upload process shall be user-friendly, with clear instructions and progress indicators.",NFR,Usability,
+L198,"The system shall be designed with testability in mind, with well-defined components, interfaces, and dependencies.",NFR,Testability,
+L199,"The product details page shall display multiple images of the product, with zoom functionality.",FR,,
+L200,"The database shall be designed to scale horizontally, supporting techniques such as sharding (partitioning data across multiple databases), replication (creating multiple copies of the data), clustering (grouping multiple database servers to work together), and read replicas (dedicated databases for read operations), to handle increasing data volumes, user loads, and query complexity, and to ensure high availability and fault tolerance.",NFR,Scalability,
+L201,The system shall allow administrators to manage product inventory.,FR,,
+L202,"The system shall comply with all applicable data privacy regulations, including but not limited to the General Data Protection Regulation (GDPR) and the California Consumer Privacy 1 Act (CCPA).",NFR,Legal Compliance,
+L203,"Administrators shall be able to define the discount type (percentage, fixed amount, free shipping), value, start and end dates, usage limits, and applicable products or categories.",FR,,
+L204,"The system shall be designed to handle unexpected errors and exceptions gracefully, preventing crashes and data corruption.",NFR,Reliability,
+L205,The system shall send alerts for any security-related events.,NFR,Security,
+L206,The system shall use error-correcting codes or other data redundancy techniques to protect against data corruption.,NFR,Reliability,
+L207,"The system shall provide helpful tooltips, inline help, and contextual guidance to assist users in completing tasks.",NFR,Usability,
+L208,Code reviews shall be conducted regularly to ensure code quality and maintainability.,NFR,Maintainability,
+L209,The disaster recovery plan shall have a Recovery Point Objective (RPO) of no more than 1 minute.,NFR,Availability,Disaster recovery RPO target.
+L210,The system shall be designed to easily integrate with new third-party systems in the future.,NFR,Maintainability,Extensibility for future third-party integrations.
+L211,The system shall provide a mechanism for users to report data privacy concerns or violations.,NFR,Legal Compliance,Mechanism for handling privacy violations/concerns.
+L212,The product review submission form shall be user-friendly and easy to complete.,NFR,Usability,
+L213,Administrators shall be able to define custom roles with specific permissions.,NFR,Security,Role and permission management.
+L214,"The system shall provide real-time monitoring of system health, availability, and performance, with automated alerts and notifications for any detected issues, and dashboards for visualizing system status.",NFR,Availability,Monitoring system health and availability.
+L215,"Support requests shall be resolved within a defined timeframe (e.g., 24 hours for high-priority issues).",NFR,Supportability,
+L216,The database shall be replicated to ensure data availability in case of a database failure.,NFR,Reliability,Database replication for fault tolerance.
+L217,The system shall allow users to delete their own product reviews.,FR,,
+L218,The system shall support A/B testing of new features.,FR,,Functional capability to run A/B experiments.
+L219,The system shall have proper monitoring and alerting system.,NFR,Operational,
+L220,The system shall allow users to report inappropriate reviews.,FR,,
+L221,The system shall maintain records of all data breaches and security incidents.,NFR,Legal Compliance,Mandatory breach record retention.
+L222,The system shall provide detailed logging of system events and user actions.,NFR,Security,Audit logging of user actions and system events.
+L223,The system shall support adding new features and modules without negatively impacting the performance or scalability of existing features.,NFR,Scalability,Extending features without degrading performance/scalability.
+L224,System administrators shall receive alerts for any critical system events.,NFR,Operational,
+L225,The system shall allow admin to manage and see the comments on blogs.,FR,,
+L226,The system shall provide a user-friendly interface for contacting customer support.,NFR,Supportability,Customer support contact interface.
+L227,The system shall be designed to minimize dependencies on specific third-party systems and to allow for easy integration with alternative systems.,NFR,Maintainability,
+L228,The installation package shall be digitally signed to ensure its authenticity and integrity.,NFR,Installability,Signed installation package integrity.
+L229,Data integrity checks shall be performed regularly.,NFR,Reliability,
+L230,The system shall maintain an audit trail of all critical operations.,NFR,Security,
+L231,The system shall allow administrators to create and send email newsletters to subscribers.,FR,,
+L232,"The system shall implement secure session management techniques, including using strong session identifiers, setting appropriate session timeouts, and protecting against session hijacking and fixation.",NFR,Security,
+L233,"The system shall be accessible to users with disabilities, complying with WCAG guidelines.",NFR,Legal Compliance,WCAG accessibility compliance.
+L234,"The system shall provide adequate tools and resources for supporting users and resolving issues, such as FAQs, knowledge bases, and customer support channels.",NFR,Supportability,
+L235,The system shall use reliable and well-tested components and libraries.,NFR,Reliability,
+L236,"The system shall allow users to filter products by rating (e.g., 4 stars and above).",FR,,
+L237,The system shall allow users to manage their shipping addresses.,FR,,
+L238,"The installation process shall be idempotent, meaning that it can be run multiple times without causing unintended side effects or errors.",NFR,Installability,
+L239,The system shall have a process for escalating and resolving critical issues.,NFR,Supportability,
+L240,"The system architecture shall be designed for horizontal scalability, allowing for the addition of server nodes to handle increasing workloads without requiring code changes or significant downtime.",NFR,Scalability,
+L241,The system shall provide tools and frameworks for accessibility testing.,NFR,Testability,
+L242,"The system shall undergo regular maintenance and updates to address bugs, security vulnerabilities, and performance issues.",NFR,Operational,Ongoing production maintenance and patching.
+L243,The system shall provide a mechanism for securely storing and managing sensitive configuration data.,NFR,Operational,Configuration management in production.
+L244,The system shall allow registered users to log in using their email address and password.,FR,,
+L245,"The system shall be designed for horizontal scalability, allowing for the addition of more servers to handle increased load.",NFR,Scalability,
+L246,"The system shall avoid ""code smells"" such as duplicated code, long methods, and large classes.",NFR,Maintainability,
+L247,The system shall be designed to support different screen sizes and resolutions.,NFR,Usability,Responsive display across screen resolutions.
+L248,The system shall use load balancing to distribute traffic evenly across multiple servers.,NFR,Availability,Distributing traffic to prevent overload/downtime.
+L249,The system shall provide a mechanism for users to provide feedback on the support they received.,NFR,Supportability,Support quality feedback mechanism.
+L250,The system shall allow administrators to add notes to an order.,FR,,
+L251,The system shall support data import and export in standard formats.,NFR,Interoperability,
+L252,The product details page shall display multiple product images.,FR,,
+L253,The API shall be versioned to allow for future updates and changes.,NFR,Interoperability,Backward-compatible API evolution.
+L254,"The system shall allow administrators to import and export inventory data in bulk (e.g., using CSV files).",FR,,
+L255,"The system shall have a comprehensive suite of automated tests (unit tests, integration tests, end-to-end tests).",NFR,Testability,
+L256,"The API shall use standard HTTP methods (GET, POST, PUT, DELETE) for resource manipulation.",NFR,Interoperability,
+L257,The system shall allow administrators to upload product videos.,FR,,
+L258,"The installation process shall allow for customization of installation options, such as selecting specific components or features to install.",NFR,Installability,
+L259,The system shall have a documented process for handling and recovering from data loss.,NFR,Availability,Disaster/data recovery process.
+L260,"Administrators shall be able to schedule the display of promotional banners (start and end dates, times).",FR,,
+L261,"The system shall have minimal external dependencies, reducing the complexity of installation and minimizing potential conflicts.",NFR,Installability,
+L262,The system shall allow users to sort search results by price (high to low).,FR,,
+L263,"The system shall require users to periodically change their passwords (e.g., every 90 days).",NFR,Security,
+L264,The system shall allow users to add multiple shipping addresses.,FR,,
+L265,"The installer shall check for sufficient disk space, memory, and other system requirements before proceeding with the installation.",NFR,Installability,
+L266,"The system shall efficiently utilize server resources (CPU, memory, disk I/O, network bandwidth) to minimize operational costs and environmental impact, aiming for an average CPU utilization below 60% and memory utilization below 80% under normal load conditions.",NFR,Performance,
+L267,"The website shall have a clean, intuitive, and user-friendly interface.",NFR,Usability,
+L268,"The system shall adhere to a consistent coding style guide and naming conventions throughout the codebase, promoting readability and understandability.",NFR,Maintainability,
+L269,The system shall be designed to minimize user errors and provide helpful and informative error messages that guide users towards resolution.,NFR,Usability,
+L270,"All security-relevant events (e.g., login attempts, password changes, access to sensitive data, system configuration changes, security alerts) shall be logged and monitored in real-time, with automated alerts for suspicious activity.",NFR,Security,
+L271,The system shall send an order confirmation email to the user.,FR,,
+L272,"The system shall integrate with third-party analytics platforms (e.g., Google Analytics) to track website traffic and user behavior.",NFR,Interoperability,Integration with third-party analytics.
+L273,"API calls to third-party services (e.g., payment gateways, shipping providers) shall complete within 3 seconds.",NFR,Performance,
+L274,"The system shall be designed to be platform-independent to the greatest extent possible, minimizing dependencies on specific operating systems, hardware, or third-party software.",NFR,Portability,
+L275,"The system shall provide clear and concise labels, instructions, and feedback to guide users through tasks and interactions.",NFR,Usability,
+L276,Admin panel should be accessible from mobile and tablet browsers.,NFR,Portability,
+L277,API calls to external services shall have an average response time of under 100 milliseconds.,NFR,Performance,
+L278,The system shall send order status update emails.,FR,,
+L279,"The checkout process shall be a one-page checkout (optional, can be multi-page as well).",NFR,Usability,Streamlined one-page checkout UX.
+L280,The system shall automatically lock user accounts after 5 consecutive failed login attempts.,NFR,Security,
+L281,"The system shall provide comprehensive administrator documentation, including an administrator manual, configuration guides, and troubleshooting guides.",NFR,Supportability,Troubleshooting and administrator documentation.
+L282,"The system shall allow administrators to generate reports on sales, inventory, and customer activity.",FR,,
+L283,The system shall provide monitoring tools to track system performance and identify potential issues.,NFR,Performance,Tracking system performance.
+L284,Test cases shall be clearly documented and linked to requirements.,NFR,Testability,
+L285,The system shall be designed to handle different time zones correctly.,FR,,Correct time zone handling behavior.
+L286,The system shall provide regular updates and patches to address bugs and security vulnerabilities.,NFR,Security,Patches addressing security vulnerabilities.
+L287,The system shall provide comprehensive logging and monitoring capabilities.,NFR,Operational,
+L288,New features should be easily added without affecting the existing ones.,NFR,Maintainability,
+L289,The system shall generate alerts for critical system events.,NFR,Operational,
+L290,The system shall provide APIs for integration with third-party systems.,NFR,Interoperability,
+L291,The system shall support upgrading from older versions without requiring a complete uninstall and reinstall.,NFR,Installability,
+L292,The system shall have a mean time between failures (MTBF) of at least 1 year.,NFR,Reliability,
+L293,The system must obtain user consent before collecting and processing personal data.,NFR,Legal Compliance,
+L294,"The knowledge base shall be well-organized, easy to navigate, and user-friendly.",NFR,Usability,
+L295,The system shall provide a Frequently Asked Questions (FAQ) page.,FR,,
+L296,The system shall be compatible with various screen resolutions.,NFR,Portability,
+L297,Scheduled maintenance shall be performed during off-peak hours and shall not exceed 2 hours per month.,NFR,Operational,Scheduled off-peak maintenance.
+L298,"The system shall comply with relevant industry standards for data exchange and interoperability (e.g., EDIFACT, HL7).",NFR,Interoperability,
+L299,All system components shall have well-defined interfaces to enable mocking and stubbing during testing.,NFR,Testability,
+L300,The system shall support webhooks or other event notification mechanisms to inform external systems of relevant events in real-time.,NFR,Interoperability,

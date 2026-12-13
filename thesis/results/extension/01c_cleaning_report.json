@@ -1,0 +1,11 @@
+{
+  "original_size": 3357,
+  "dropped_missing": 0,
+  "dropped_truncated": 8,
+  "dropped_normalised_near_dups": 266,
+  "merged_regulatory_to_legal": 2,
+  "dropped_full_duplicates": 0,
+  "text_label_conflicts": 0,
+  "dropped_text_duplicates_final": 0,
+  "final_size": 3083
+}
